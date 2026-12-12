@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" fill="none">
+  <defs>
+    <linearGradient id="bg-glow" x1="80" y1="40" x2="560" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="card-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="bar-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="area-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glows -->
+  <circle cx="220" cy="180" r="140" fill="#6366F1" fill-opacity="0.22" filter="url(#soft-blur)"/>
+  <circle cx="440" cy="310" r="130" fill="#8B5CF6" fill-opacity="0.2" filter="url(#soft-blur)"/>
+
+  <!-- Subtle Architecture Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <path d="M40 90H600M40 170H600M40 250H600M40 330H600M40 410H600"/>
+    <path d="M120 30V470M240 30V470M360 30V470M480 30V470"/>
+  </g>
+
+  <!-- Main Workspace Window -->
+  <rect x="64" y="64" width="512" height="340" rx="20" fill="#151B2E" fill-opacity="0.92" stroke="url(#card-stroke)" stroke-width="1.5"/>
+
+  <!-- Window Top Bar -->
+  <rect x="64" y="64" width="512" height="44" rx="20" fill="#1B233B" fill-opacity="0.9"/>
+  <rect x="64" y="92" width="512" height="16" fill="#1B233B" fill-opacity="0.9"/>
+  <circle cx="92" cy="86" r="5" fill="#F43F5E"/>
+  <circle cx="110" cy="86" r="5" fill="#F59E0B"/>
+  <circle cx="128" cy="86" r="5" fill="#10B981"/>
+  <rect x="220" y="78" width="200" height="16" rx="8" fill="#0B1020" fill-opacity="0.7"/>
+  <rect x="242" y="84" width="110" height="4" rx="2" fill="#818CF8" fill-opacity="0.6"/>
+
+  <!-- Left Code/Module Panel -->
+  <rect x="88" y="130" width="210" height="248" rx="14" fill="#0E1426" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <rect x="106" y="150" width="84" height="10" rx="5" fill="url(#bar-fill)"/>
+  <rect x="106" y="176" width="142" height="7" rx="3.5" fill="#475569"/>
+  <rect x="122" y="194" width="112" height="7" rx="3.5" fill="#6366F1" fill-opacity="0.7"/>
+  <rect x="122" y="212" width="132" height="7" rx="3.5" fill="#8B5CF6" fill-opacity="0.6"/>
+  <rect x="106" y="230" width="96" height="7" rx="3.5" fill="#475569"/>
+  <rect x="106" y="256" width="174" height="1" fill="#FFFFFF" fill-opacity="0.07"/>
+
+  <!-- Build Pipeline Status Pills -->
+  <rect x="106" y="274" width="174" height="36" rx="10" fill="#151B2E" stroke="#6366F1" stroke-opacity="0.35"/>
+  <circle cx="126" cy="292" r="6" fill="#10B981"/>
+  <rect x="142" y="287" width="86" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="142" y="297" width="54" height="4" rx="2" fill="#94A3B8"/>
+
+  <rect x="106" y="322" width="174" height="36" rx="10" fill="#151B2E" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="126" cy="340" r="6" fill="#8B5CF6"/>
+  <rect x="142" y="335" width="96" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="142" y="345" width="66" height="4" rx="2" fill="#94A3B8"/>
+
+  <!-- Right Analytics & Growth Chart Panel -->
+  <rect x="316" y="130" width="236" height="148" rx="14" fill="#0E1426" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <rect x="336" y="148" width="96" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="492" y="146" width="40" height="14" rx="7" fill="#10B981" fill-opacity="0.2"/>
+  <rect x="500" y="151" width="24" height="4" rx="2" fill="#34D399"/>
+
+  <!-- Smooth Growth Curve -->
+  <path d="M336 250 C365 245, 385 215, 415 218 C445 221, 465 185, 495 178 C512 174, 524 166, 534 158 L534 260 L336 260 Z" fill="url(#area-grad)"/>
+  <path d="M336 250 C365 245, 385 215, 415 218 C445 221, 465 185, 495 178 C512 174, 524 166, 534 158" stroke="url(#bar-fill)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="495" cy="178" r="5" fill="#FFFFFF" stroke="#6366F1" stroke-width="2.5"/>
+  <circle cx="534" cy="158" r="5" fill="#FFFFFF" stroke="#A855F7" stroke-width="2.5"/>
+
+  <!-- Bottom Right Feature Nodes -->
+  <rect x="316" y="294" width="110" height="84" rx="14" fill="#0E1426" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <rect x="332" y="310" width="28" height="28" rx="8" fill="url(#bar-fill)" fill-opacity="0.25"/>
+  <path d="M347 316L341 325H346L344 332L351 323H346L347 316Z" fill="#A5B4FC"/>
+  <rect x="332" y="348" width="72" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="332" y="360" width="48" height="5" rx="2.5" fill="#94A3B8"/>
+
+  <rect x="442" y="294" width="110" height="84" rx="14" fill="#0E1426" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <rect x="458" y="310" width="28" height="28" rx="8" fill="#8B5CF6" fill-opacity="0.25"/>
+  <circle cx="472" cy="324" r="6" stroke="#C4B5FD" stroke-width="2"/>
+  <path d="M472 315V318M472 330V333M463 324H466M478 324H481" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="458" y="348" width="72" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="458" y="360" width="56" height="5" rx="2.5" fill="#94A3B8"/>
+
+  <!-- Floating Decorative Nodes -->
+  <rect x="28" y="210" width="64" height="64" rx="16" fill="#151B2E" stroke="#6366F1" stroke-opacity="0.5"/>
+  <path d="M52 242L58 248L70 236" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="536" y="196" width="76" height="44" rx="12" fill="#151B2E" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <rect x="550" y="210" width="48" height="6" rx="3" fill="url(#bar-fill)"/>
+  <rect x="550" y="222" width="32" height="4" rx="2" fill="#A1A1AA"/>
+</svg>
